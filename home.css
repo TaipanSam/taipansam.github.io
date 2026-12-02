@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light;
+  background: #f5f2e8;
+  color: #1b251f;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-size: 20px; line-height: 1.5; }
+main { max-width: 940px; margin: auto; padding: clamp(26px, 5vw, 60px) clamp(20px, 6vw, 66px); }
+header { text-align: center; margin-bottom: 26px; }
+h1, h2, p, ul { margin: 0; }
+h1 { font-size: clamp(48px, 8vw, 79px); font-weight: 400; line-height: 1; letter-spacing: -.055em; }
+.sh-motto { font-style: italic; margin: 9px 0 13px; }
+.sh-motto a { color: inherit; text-decoration: none; }
+.sh-motto a:hover { text-decoration: underline; }
+.sh-intro, .sh-availability { margin-inline: auto; max-width: 63ch; text-wrap: pretty; }
+.sh-availability { margin-top: 12px; font-size: 18px; }
+a { color: #20533b; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+.sh-body { border-block: 1px solid #aaa99a; padding: 24px 0; display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(24px, 6vw, 68px); }
+h2 { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 15px; }
+ul { list-style: none; padding: 0; display: grid; gap: 12px; }
+li > a { font-size: 21px; line-height: 1.27; }
+.sh-note { margin-top: 3px; color: #4f5a4f; font-size: 18px; line-height: 1.4; }
+footer { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-top: 17px; font-size: 18px; }
+footer img { width: 110px; height: auto; }
+.sh-contact { margin-top: 9px; }
+@media (max-width: 580px) {
+  .sh-body { grid-template-columns: 1fr; }
+  footer { flex-wrap: wrap; }
+  h2 { margin-bottom: 9px; }
+}

@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("cormorant-garamond-regular.woff") format("woff");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("cormorant-garamond-italic.woff") format("woff");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+body, body * {
+  font-family: "Cormorant Garamond", Garamond, Georgia, serif !important;
+}
