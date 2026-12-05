@@ -1,3 +1,12 @@
+---
+layout: null
+# Add each new note here. This list also supplies the email alert feed.
+notes:
+  - title: "Tasmania, The Great Irish Famine, and the Mayor of New York"
+    path: /tasmania-irish-famine-mayor-new-york.html
+    description: "Stories From Long Nights At The Bar"
+    published: "2026-11-26"
+---
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -5,6 +14,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Short essays, half-formed ideas, and things Sam Hogg is still thinking through. On technology, statecraft, power and human judgement.">
   <title>Marginal Takes – Sam Hogg</title>
+  <link rel="alternate" type="application/rss+xml" title="Marginal Takes by Sam Hogg" href="/notes.xml">
   <link rel="canonical" href="https://taipansam.com/marginal-takes.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Marginal Takes – Sam Hogg">
@@ -110,13 +120,16 @@
       <p class="subtitle">Short essays, half-formed ideas, and things I'm still thinking through.</p>
     </header>
     <ul class="essay-list" aria-label="Essays">
+      {% for note in page.notes %}
       <li>
         <article>
-          <h2><a href="https://taipansam.com/tasmania-irish-famine-mayor-new-york.html" target="_blank" rel="noopener">Tasmania, The Great Irish Famine, and the Mayor of New York</a></h2>
-          <p class="essay-description">Stories From Long Nights At The Bar</p>
-          <time datetime="2026-11">November 2026</time>
+          <h2><a href="{{ note.path | escape }}" target="_blank" rel="noopener">{{ note.title | escape }}</a></h2>
+          <p class="essay-description">{{ note.description | escape }}</p>
+          <time datetime="{{ note.published | escape }}">{{ note.published | date: "%B %Y" }}</time>
         </article>
       </li>
+      {% endfor %}
+      <!-- Older writing. Add new notes to the list at the top of this file so readers also receive an alert. -->
       <li>
         <article>
           <h2><a href="https://taipansam.com/british-adventuring-and-eccentrics.html" target="_blank" rel="noopener">On British Adventuring and Eccentrics</a></h2>

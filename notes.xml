@@ -1,0 +1,24 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Marginal Takes by Sam Hogg</title>
+    <link>https://taipansam.com/marginal-takes.html</link>
+    <description>Essays and shorter notes by Sam Hogg.</description>
+    <language>en-GB</language>
+    <atom:link href="https://taipansam.com/notes.xml" rel="self" type="application/rss+xml"/>
+    {% assign archive = site.pages | where: "url", "/marginal-takes.html" | first %}
+    {% for note in archive.notes %}
+    {% assign url = note.path | prepend: 'https://taipansam.com' | xml_escape %}
+    <item>
+      <title>{{ note.title | xml_escape }}</title>
+      <link>{{ url }}</link>
+      <guid isPermaLink="true">{{ url }}</guid>
+      <description>{{ note.description | xml_escape }}</description>
+      <pubDate>{{ note.published | date_to_rfc822 }}</pubDate>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>
