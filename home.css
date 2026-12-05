@@ -21,6 +21,23 @@ h2 { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; margin-b
 ul { list-style: none; padding: 0; display: grid; gap: 12px; }
 li > a { font-size: 21px; line-height: 1.27; }
 .sh-note { margin-top: 3px; color: #4f5a4f; font-size: 18px; line-height: 1.4; }
+.sh-signup { margin-top: 26px; padding-top: 21px; border-top: 1px solid #aaa99a; scroll-margin-top: 24px; }
+.sh-signup h2 { margin-bottom: 7px; }
+.sh-signup label { display: block; margin: 11px 0 4px; font-size: 17px; }
+.sh-signup-fields { display: flex; flex-wrap: wrap; gap: 8px; }
+.sh-signup-fields input, .sh-signup-fields button {
+  border: 1px solid #777c72;
+  border-radius: 3px;
+  min-height: 44px;
+  padding: 7px 12px;
+  font: inherit;
+  line-height: 1.25;
+}
+.sh-signup-fields input { flex: 1 1 150px; min-width: 0; background: #fffdf7; color: inherit; }
+.sh-signup-fields button { background: #20533b; color: #fffdf7; border-color: #20533b; cursor: pointer; }
+.sh-signup-fields button:hover { background: #173e2c; }
+.sh-signup-fields :focus-visible { outline: 2px solid #20533b; outline-offset: 3px; }
+.sh-signup-detail { margin-top: 8px; color: #4f5a4f; font-size: 16px; }
 footer { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-top: 17px; font-size: 18px; }
 footer img { width: 110px; height: auto; }
 .sh-contact { margin-top: 9px; }

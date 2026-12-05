@@ -75,6 +75,7 @@ notes:
       letter-spacing: -0.025em;
     }
     .subtitle { max-width: 58ch; margin: 0; color: #62625d; font-size: 16px; line-height: 1.75; }
+    .subscribe-link { display: inline-block; margin-top: 10px; color: #20533b; text-underline-offset: .18em; }
     .essay-list { margin: 0; padding: 0; list-style: none; }
     .essay-list > li { padding: 28px 0 29px; border-top: 1px solid #e8e8e4; }
     .essay-list > li:last-child { border-bottom: 1px solid #e8e8e4; }
@@ -118,6 +119,7 @@ notes:
     <header class="page-header">
       <h1>Marginal Takes</h1>
       <p class="subtitle">Short essays, half-formed ideas, and things I'm still thinking through.</p>
+      <a class="subscribe-link" href="/#subscribe">Get new notes by email</a>
     </header>
     <ul class="essay-list" aria-label="Essays">
       {% for note in page.notes %}
