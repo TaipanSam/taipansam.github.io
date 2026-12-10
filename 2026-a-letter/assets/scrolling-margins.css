@@ -1,0 +1,278 @@
+/* A narrow rail on either side keeps the centred list aligned with its heading. */
+.illustrated-list {
+  --rail-width: clamp(54px, 15vw, 147px);
+  --list-width: 56ch;
+  --spread: min(calc(100vw - 1.5rem), calc(var(--list-width) + var(--rail-width) + var(--rail-width)));
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 1fr) var(--rail-width);
+  width: var(--spread);
+  margin-inline-start: calc((100% - var(--spread)) / 2);
+  margin-block-end: 1.5em;
+}
+.illustrated-list.bars { --list-width: 31ch; }
+.illustrated-list.markets { --list-width: 30ch; --rail-width: clamp(82px, 18vw, 165px); }
+.illustrated-list > .interlude-list {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  margin-block: 0;
+}
+.illustrated-list > ul > li:last-child { margin-bottom: 0; }
+.illustrated-list:is(.advice, .bars, .markets) { min-height: clamp(14rem, 42svh, 23rem); }
+.doodle-rail {
+  grid-row: 1;
+  align-self: stretch;
+  min-width: 0;
+  overflow-anchor: none;
+}
+.doodle-rail > :first-child {
+  position: sticky;
+  top: var(--follow-inset, clamp(12px, 30vh, 240px));
+}
+.outer-scroll-reader .doodle-rail > :first-child { position: relative; top: var(--outer-offset, 0px); }
+.margin-doodle {
+  margin: 0;
+  color: #72272e;
+  user-select: none;
+}
+.margin-doodle svg { display: block; width: 100%; height: auto; }
+.margin-doodle.martini { width: min(100%, 6.5rem); margin-inline-start: auto; }
+[data-margin="left"] > .doodle-rail { grid-column: 1; margin-inline-end: 6%; }
+[data-margin="right"] > .doodle-rail { grid-column: 3; margin-inline-start: 6%; }
+.shoulder img { display: block; width: 100%; height: auto; }
+.catalogue { padding-block-start: .2em; }
+.martini-replay {
+  display: block;
+  min-height: 44px;
+  margin: auto;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: italic .9rem/1.25 "Cormorant Garamond", Garamond, Georgia, serif;
+  text-decoration: underline;
+  text-decoration-color: #c8aeb0;
+  text-underline-offset: .2em;
+  cursor: pointer;
+}
+.martini-replay:hover { text-decoration-color: currentColor; }
+@media(max-width: 620px) {
+  .illustrated-list { --spread: min(calc(100vw - 1rem), calc(var(--list-width) + var(--rail-width) + var(--rail-width))); }
+  [data-margin="left"] > .doodle-rail { margin-inline-end: 2px; }
+  [data-margin="right"] > .doodle-rail { margin-inline-start: 2px; }
+  .margin-doodle svg :is(path, ellipse, circle) { vector-effect: non-scaling-stroke; stroke-width: .8px; }
+  .martini-replay { position: absolute; inset: 0; width: 100%; min-height: 44px; font-size: 0; }
+}
+.martini-shaker, .martini-stream, .martini-ripple { opacity: 0; }
+.martini-shaker { transform-origin: 104px 38px; }
+.martini-garnish { transform-origin: 151px 74px; }
+.martini-stream { stroke-dasharray: 1; }
+
+/* Static poses for print, reduced motion and browsers without JavaScript. */
+.leaf-one { transform: translate(105px, 184px) rotate(19deg); }
+.leaf-two { transform: translate(47px, 146px) rotate(-20deg); }
+.leaf-three { transform: translate(98px, 102px) rotate(27deg); }
+.notebook-wind { opacity: .6; }
+
+/* The record uses the outline of the photographed sleeve as its front edge. */
+.sleeve { position: relative; isolation: isolate; width: min(100%, 84vw); margin-inline: auto; }
+.sleeve > .record-rail {
+  position: absolute; top: .6rem; bottom: .6rem; right: max(-6vw, -4.5rem);
+  width: clamp(38px, 11vw, 88px); margin: 0; pointer-events: none;
+}
+.sleeve .jacket { isolation: isolate; z-index: 1; }
+.jacket > img {
+  position: relative;
+  clip-path: polygon(1.2% 2.4%, 2.2% 1.1%, 93.8% 1.2%, 94.8% 2.1%, 94.7% 97.2%, 94% 98%, 2.3% 98.4%, 1.1% 97.3%);
+}
+/* Each track covers the printed title and artist, independently of the sliding disc. */
+.jacket > img { pointer-events: none; }
+.track-side {
+  position: absolute;
+  z-index: 2;
+  top: 42%;
+  bottom: 9.5%;
+  display: grid;
+}
+.side-a { left: 6.5%; right: 48.7%; grid-template-rows: 9.4fr 11.8fr 11.7fr 8.1fr 7.5fr; }
+.side-b { left: 52%; right: 5.2%; grid-template-rows: 13fr 8.2fr 8.8fr 10.7fr 7.8fr; }
+.track-side .track-hit { position: relative; min-height: 0; touch-action: manipulation; }
+.track-label {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.track-list summary { margin-inline: auto; padding: .25rem; text-decoration: underline; text-underline-offset: .17em; }
+.track-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; text-align: left; }
+.track-columns ol { margin: .5rem 0; padding-inline-start: 1.5rem; }
+.track-columns li { padding: 0; margin: 0; }
+.track-columns a { display: block; align-content: center; min-height: 44px; padding: .35rem 0; }
+@media (max-width: 540px) {
+  .track-columns { display: block; max-width: 30ch; margin-inline: auto; }
+}
+
+.vinyl {
+  display: block;
+  width: 100%; aspect-ratio: 1;
+  border: 1px solid #252526; border-radius: 50%;
+  overflow: hidden;
+  pointer-events: none;
+}
+.vinyl::before {
+  content: "";
+  position: absolute; inset: 0;
+  border-radius: inherit;
+  background:
+    radial-gradient(circle, #cdbd9c 0 .6%, #702e35 .8% 15%, transparent 15.3%),
+    repeating-radial-gradient(circle, transparent 0 1.4px, #9995 1.6px, transparent 2px 3.2px),
+    conic-gradient(from 40deg, #161517, #414044 12%, #171618 21%, #101011 42%, #555457 52%, #19191b 66%, #161517);
+  transform: rotate(7deg);
+}
+
+/* The bullet colours are the key to the five month-end price series. */
+.markets .vlx { --ink: #8a3544; }
+.markets .glen { --ink: #345e79; }
+.markets .aaf { --ink: #457263; }
+.markets .qq { --ink: #92612c; }
+.markets .chg { --ink: #756084; }
+.markets li::marker { color: var(--ink); }
+.markets li a { color: inherit; text-decoration: underline dotted #c9bcb6; }
+.markets li a:hover, .markets li a:focus-visible { text-decoration-color: var(--ink); }
+.price-chart { padding-block: .3rem; color: #463e38; }
+.price-chart figcaption { text-align: left; color: inherit; font-size: 1.05rem; line-height: 1.1; margin: 0 0 .3rem; }
+.price-chart figcaption small { display: block; margin-top: .2rem; font-size: .8rem; font-style: italic; }
+.chart-grid { fill: none; stroke: #ded7ce; stroke-width: .75; }
+.chart-grid .baseline { stroke: #97897f; stroke-dasharray: 3 2; }
+.chart-scale { font-size: 13px; fill: #665a51; }
+.chart-lines { fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.chart-lines polyline { stroke: var(--ink); }
+.chart-period { display: flex; justify-content: space-between; font: italic .8rem/1.1 "Cormorant Garamond", Georgia, serif; }
+.price-reveal { transform-box: fill-box; transform-origin: left center; }
+@media (max-width: 690px) {
+  .price-chart figcaption { font-size: .92rem; }
+  .price-chart figcaption small, .chart-period { font-size: .75rem; }
+  .chart-scale { display: none; }
+  .chart-lines { stroke-width: 2.6; }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .tracks-scroll .margin-doodle :is(.notebook-wind, .notebook-leaf, .martini-shaker, .martini-stream, .martini-liquid, .martini-garnish, .martini-ripple, .drawer-slide, .year-card, .price-reveal),
+  .tracks-scroll .shoulder img, .tracks-scroll .vinyl, .tracks-scroll .vinyl::before {
+    animation-duration: 1s;
+    animation-delay: var(--doodle-offset, 0s);
+    animation-fill-mode: both;
+    animation-play-state: paused;
+    animation-timing-function: ease-in-out;
+  }
+  .tracks-scroll .leaf-one { animation-name: leaf-one-drift; }
+  .tracks-scroll .leaf-two { animation-name: leaf-two-drift; }
+  .tracks-scroll .leaf-three { animation-name: leaf-three-drift; }
+  .tracks-scroll .notebook-wind { animation-name: notebook-breeze; }
+  .tracks-scroll .martini-shaker { animation-name: martini-tilt; }
+  .tracks-scroll .martini-stream { animation-name: martini-pour; }
+  .tracks-scroll .martini-liquid { animation-name: martini-fill; }
+  .tracks-scroll .martini-garnish { animation-name: martini-lower; }
+  .tracks-scroll .martini-ripple { animation-name: martini-settle; }
+  .tracks-scroll .shoulder img {
+    mask-image: linear-gradient(100deg, transparent 32%, black 48%);
+    mask-size: 200% 100%;
+    animation-name: shoulder-in-ink;
+  }
+  .tracks-scroll .drawer-slide { animation-name: open-catalogue; }
+  .tracks-scroll .year-card { animation-name: lift-year-card; }
+  .tracks-scroll .vinyl { animation-name: ease-out-record; }
+  .tracks-scroll .vinyl::before { animation-name: turn-record; }
+  .tracks-scroll .price-reveal { animation-name: draw-share-prices; animation-timing-function: linear; }
+}
+@keyframes shoulder-in-ink {
+  0% { mask-position: 30% center; }
+  65%, 100% { mask-position: 100% center; }
+}
+@keyframes open-catalogue {
+  0% { transform: translate(24px, -32px); }
+  42% { transform: translate(4px, -5px); }
+  80%, 100% { transform: none; }
+}
+@keyframes lift-year-card {
+  0%, 14% { transform: translateY(17px); }
+  42%, 100% { transform: none; }
+}
+@keyframes ease-out-record {
+  0% { transform: translateX(-60%); }
+  58%, 100% { transform: none; }
+}
+@keyframes turn-record {
+  0%, 12% { transform: rotate(-6deg); }
+  85%, 100% { transform: rotate(7deg); }
+}
+@keyframes draw-share-prices {
+  from { transform: scaleX(0); }
+  82%, 100% { transform: scaleX(1); }
+}
+@keyframes leaf-one-drift {
+  0% { transform: translate(68px,40px) rotate(-19deg) scale(.65); opacity: 0; }
+  11% { transform: translate(85px,29px) rotate(14deg); opacity: 1; }
+  25% { transform: translate(115px,54px) rotate(48deg) scaleX(.84); }
+  43% { transform: translate(78px,93px) rotate(-24deg); }
+  58% { transform: translate(38px,123px) rotate(-58deg) scaleX(.7); }
+  75% { transform: translate(61px,157px) rotate(16deg); }
+  89% { transform: translate(111px,171px) rotate(48deg) scaleX(.85); }
+  100% { transform: translate(105px,184px) rotate(19deg); }
+}
+@keyframes leaf-two-drift {
+  0%, 23% { transform: translate(67px,41px) rotate(-19deg) scale(.65); opacity: 0; }
+  34% { transform: translate(87px,28px) rotate(18deg); opacity: 1; }
+  48% { transform: translate(116px,67px) rotate(57deg) scaleX(.78); }
+  67% { transform: translate(82px,100px) rotate(-9deg); }
+  84% { transform: translate(32px,123px) rotate(-45deg) scaleX(.8); }
+  100% { transform: translate(47px,146px) rotate(-20deg); }
+}
+@keyframes leaf-three-drift {
+  0%, 51% { transform: translate(66px,40px) rotate(-21deg) scale(.65); opacity: 0; }
+  64% { transform: translate(86px,28px) rotate(3deg); opacity: 1; }
+  77% { transform: translate(114px,44px) rotate(42deg) scaleX(.83); }
+  90% { transform: translate(88px,77px) rotate(-19deg); }
+  100% { transform: translate(98px,102px) rotate(27deg); }
+}
+@keyframes notebook-breeze {
+  0%, 12% { opacity: 0; }
+  40% { opacity: .54; }
+  58% { opacity: .22; }
+  85%, 100% { opacity: .6; }
+}
+
+
+@keyframes martini-tilt {
+  0% { opacity: 0; transform: translate(-12px, -6px) rotate(-36deg); }
+  16%, 53% { opacity: 1; transform: none; }
+  68%, 100% { opacity: 0; transform: translate(-10px, -9px) rotate(-32deg); }
+}
+@keyframes martini-pour {
+  0%, 16% { opacity: 0; stroke-dashoffset: 1; }
+  22% { opacity: 1; }
+  28%, 51% { opacity: 1; stroke-dashoffset: 0; }
+  59%, 100% { opacity: 0; stroke-dashoffset: -1; }
+}
+@keyframes martini-fill {
+  0%, 24% { transform: translateY(38px); }
+  58%, 100% { transform: none; }
+}
+@keyframes martini-lower {
+  0%, 60% { opacity: 0; transform: translate(16px, -34px) rotate(10deg); }
+  69% { opacity: 1; }
+  84% { transform: translate(-1px, 2px) rotate(-2deg); }
+  94%, 100% { opacity: 1; transform: none; }
+}
+@keyframes martini-settle {
+  0%, 77%, 100% { opacity: 0; }
+  85% { opacity: .75; }
+}
+
+@media print {
+  .illustrated-list { display: block; margin-inline: 0; width: auto; }
+  .doodle-rail > :first-child, .outer-scroll-reader .doodle-rail > :first-child { position: static; }
+  .record-rail { display: none; }
+  .margin-doodle { width: 6rem; margin: .5rem auto; }
+  .martini-replay { display: none; }
+}
