@@ -14,6 +14,12 @@ notes:
     path: /tasmania-irish-famine-mayor-new-york.html
     description: "Stories From Long Nights At The Bar"
     published: "2026-11-26"
+# Website only, outside the email alert feed.
+web_only:
+  - title: "1871 & 2027: Behind The Frontier"
+    path: /1871-2027-behind-the-frontier.html
+    description: "What can the Iwakura Mission of 1871 tell us about the countries trying to catch up with the United States and China in AI?"
+    published: "2026-12-17"
 ---
 <!DOCTYPE html>
 <html lang="en-GB">
@@ -130,7 +136,8 @@ notes:
       <a class="subscribe-link" href="/#subscribe">Get new notes by email</a>
     </header>
     <ul class="essay-list" aria-label="Essays">
-      {% for note in page.notes %}
+      {% assign entries = page.notes | concat: page.web_only | sort: 'published' | reverse %}
+      {% for note in entries %}
       <li>
         <article>
           <h2><a href="{{ note.path | escape }}" target="_blank" rel="noopener">{{ note.title | escape }}</a></h2>
