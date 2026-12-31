@@ -1,133 +1,28 @@
-<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="How Australia can turn data centres, frontier AI access and public trust into a stronger strategic position.">
-  <title>Australia’s AI Strategy Can Work – Sam Hogg</title>
-  <link rel="canonical" href="https://taipansam.com/australia-ai-strategy.html">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="Australia’s AI Strategy Can Work">
-  <meta property="og:description" content="How Australia can turn data centres, frontier AI access and public trust into a stronger strategic position.">
-  <meta property="og:url" content="https://taipansam.com/australia-ai-strategy.html">
-  <meta property="og:image" content="https://taipansam.com/australia-ai-strategy-image9.png">
-  <meta property="og:image:alt" content="River Red Gums at the Water’s Edge, a framed landscape painting by Lorraine Saltmarsh.">
-  <style>
-    * { box-sizing: border-box; }
-    html { color-scheme: light; }
-    body {
-      font-family: "Cormorant Garamond", Garamond, Georgia, serif;
-      font-size: 20px;
-      font-weight: 400;
-      line-height: 1.65;
-      color: #111;
-      background: #fff;
-      max-width: 728px;
-      margin: 60px auto;
-      padding: 0 24px;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      text-rendering: optimizeLegibility;
-      overflow-wrap: break-word;
-    }
-    nav { margin-bottom: 48px; font-size: 0.95rem; }
-    nav a { color: #111; text-decoration: none; margin-right: 20px; }
-    nav a:hover { text-decoration: underline; }
-    a { color: #0b3a5d; text-underline-offset: 0.15em; }
-    a:focus-visible { outline: 3px solid #b46613; outline-offset: 4px; }
-    h1 { font-size: 1.9rem; line-height: 1.3; margin: 0 0 8px; }
-    .subtitle { font-size: 1.2em; color: #555; font-style: italic; margin: 0 0 48px; }
-    h2 { font-size: 1.35em; line-height: 1.3; margin: 1.8em 0 0.8em; }
-    p { margin: 0 0 1.4em; }
-    figure { margin: 34px 0 38px; }
-    figure img { display: block; width: 100%; height: auto; }
-    table { width: 100%; border-collapse: collapse; margin: 30px 0 36px; font-size: 0.96em; }
-    th, td { border-bottom: 1px solid #ddd; padding: 12px 8px; text-align: left; vertical-align: top; }
-    th:first-child, td:first-child { padding-left: 0; }
-    th:last-child, td:last-child { padding-right: 0; text-align: right; }
-    th { font-weight: 700; }
-    td strong { font-weight: 700; }
-    .footnotes { border-top: 1px solid #ccc; margin-top: 44px; padding-top: 12px; font-size: 0.9em; }
-    .footnotes li { padding-left: 5px; margin-bottom: 16px; scroll-margin-top: 24px; }
-    .footnotes a { overflow-wrap: anywhere; }
-    sup { font-style: normal; line-height: 0; font-size: 0.72em; }
-    [role="doc-noteref"] { scroll-margin-top: 24px; text-decoration: none; }
-    .back-to-essays { border-top: 1px solid #ddd; margin-top: 44px; padding-top: 22px; font-size: 0.9em; }
-    .key-points { padding-left: 1.25em; margin: 0 0 2em; }
-    .key-points li { padding-left: 0.25em; margin-bottom: 1em; }
-    .key-points li:last-child { margin-bottom: 0; }
-    .note-group { white-space: nowrap; }
-    .note-separator { font-size: 0.72em; vertical-align: super; line-height: 0; }
-    [id^="fnref-"] { scroll-margin-top: 24px; }
-    .footnotes ol { padding-left: 1.4em; }
-    .footnotes li:target { background: #faf4e8; outline: 6px solid #faf4e8; }
-    @media (max-width: 600px) {
-      body { margin: 32px auto; padding: 0 20px; }
-      nav { margin-bottom: 34px; }
-      .subtitle { margin-bottom: 36px; }
-      table { font-size: 0.83em; }
-      th, td { padding: 10px 5px; }
-    }
-    @media print {
-      body { max-width: none; margin: 0; padding: 0; font-size: 12pt; }
-      nav, .back-to-essays { display: none !important; }
-      figure, table { break-inside: avoid; }
-    }
-  
-    figcaption { margin-top: 10px; color: #555; font-size: 0.8em; font-style: italic; line-height: 1.5; text-align: center; }
-  
-    h1 { font-size: clamp(30px, 5.5vw, 40px); }
-    h3 { font-size: 1.12em; line-height: 1.4; margin: 1.7em 0 0.7em; }
-    .article-meta { color: #666; font-size: 0.8em; margin: 0 0 28px; }
-    li { margin-bottom: 1em; padding-left: 0.15em; }
-    ul { margin: 0 0 1.5em; padding-left: 1.3em; }
-    li > ul { margin-top: 0.9em; }
-    li > img, p > img { display: block; max-width: 100%; height: auto; margin: 28px 0; }
-    figure a { display: block; }
-    .section-divider { margin: 40px auto; max-width: 540px; }
-    .table-scroll { overflow-x: auto; margin: 28px 0 36px; overscroll-behavior-x: contain; }
-    .table-scroll table { margin: 0; font-size: 0.84em; line-height: 1.5; }
-    .committee-table { min-width: 620px; }
-    .committee-table th:first-child { width: 22%; }
-    .committee-table th:nth-child(2) { width: 24%; }
-    th:last-child, td:last-child { text-align: left; }
-    th, td { padding: 12px 10px; }
-    td p, th p { margin: 0 0 0.6em; }
-    td p:last-child, th p:last-child { margin-bottom: 0; }
-    .callout { border-left: 2px solid #aaa; background: #fafaf7; padding: 20px 24px; margin: 34px 0; }
-    .callout h3 { margin-top: 0; }
-    .callout p:last-child { margin-bottom: 0; }
-    .chart-label { margin: 28px 0 -16px; text-align: center; font-size: 0.9em; }
-    @media (max-width: 600px) {
-      .table-scroll table { font-size: 0.82em; }
-      .members-table th:first-child { width: 30%; }
-      .callout { padding: 16px 18px; }
-    }
-</style>
-  <link rel="stylesheet" href="/typography.css">
-</head>
-<body>
-  <nav aria-label="Main navigation">
-    <a href="https://taipansam.com/">Home</a>
-    <a href="https://taipansam.com/marginal-takes.html">Marginal Takes</a>
-  </nav>
-  <main>
-    <article aria-labelledby="article-title"><header><h1 id="article-title">Australia’s AI Strategy Can Work</h1>
-<p class="article-meta"><time datetime="2026-11-05">5 November 2026</time></p>
-</header>
-<figure><img src="australia-ai-strategy-image9.png" width="1559" height="1211" alt="River Red Gums at the Water’s Edge, a framed landscape painting by Lorraine Saltmarsh." decoding="async"><figcaption>Lorraine Saltmarsh - River Red Gums at the Water's Edge (c. 1960s)</figcaption>
+---
+layout: "letterhead"
+kind: "essay"
+title: "Australia’s AI Strategy Can Work"
+browser_title: "Australia’s AI Strategy Can Work – Sam Hogg"
+description: "How Australia can turn data centres, frontier AI access and public trust into a stronger strategic position."
+image: "https://taipansam.com/australia-ai-strategy-image9.png"
+image_alt: "River Red Gums at the Water’s Edge, a framed landscape painting by Lorraine Saltmarsh."
+issued: "2026-11-05"
+issue_label: "5 November 2026"
+viewer: true
+---
+<figure class="artwork"><a class="enlarge" href="australia-ai-strategy-image9.png"><img alt="River Red Gums at the Water’s Edge, a framed landscape painting by Lorraine Saltmarsh." decoding="async" height="1211" src="australia-ai-strategy-image9.png" width="1559"/></a><figcaption>Lorraine Saltmarsh - River Red Gums at the Water's Edge (c. 1960s) <a class="fullart" href="australia-ai-strategy-image9.png">View in colour</a></figcaption>
 </figure>
 <h2>Foreword</h2>
 <p>The world is changing. We are in the dusk of one era, and the dawn of another. Ideas, norms and social contracts that underpinned global trade, cooperation and ‘multinationalism’ since the end of World War II have been severely tested. New advances in a technology called Artificial Intelligence (AI) seem to have the potential to reshape many elements of the global economy and power structure, how we as humans understand maths and science, perhaps even our own existence.</p>
 <p>Two countries sit at the table: China and the United States. A small group of other powerful but less influential nations must battle to buy a seat at that table, often between themselves, by offering a suite of different things the two powers find attractive. Analysts and policy-types tend to refer to this group as ‘Middle Powers,’ although each is governed by its own national interest and incentives and not all share the same values or ambitions.</p>
 <p>Australia sits in a unique position among this group when it comes to pitching for a seat. It has cheap renewable energy, huge amounts of land, a stable democracy (and is a long-standing security and intelligence partner of the United States), continuity between administrations, an educated public, and represents a stepping stone into the wider Asia-Pacific region. Western frontier AI companies like Anthropic and OpenAI have committed rhetorically and financially to expanding in Australia - with a series of asks. The Government has signalled an interest in having them, citing national security and safety reasons for doing so. But a number of legitimate blockers sit in the way, and with the Government due to publish its AI regulation in the first quarter of next year, the country is drawing the close of a key period for setting itself on a strong foundation for the next decade.</p>
 <p>Being a ‘Middle Power’ means spotting moments where the scale tilts slightly in your favour and acting with speed and drive. Now is one such moment. As I write this note on the morning after the US Midterms, America has emphatically rejected many elements of the second Trump administration - and concerns around AI data centres seemed to have played a part in the wider discontent. In the coming months and years, a Democrat-controlled Senate and House may block, question and hold hearings into the AI leaders who aligned themselves too closely with the Trump White House over the last 24 months. The Party may seek to differentiate itself from the Republicans by going hard on AI regulation, AI safety, and the community benefits aspect of this technology as it heads into the next election, riding on popular resentment and discontent. Data centre rollout won’t end totally, but may find itself blocked and burdened by politics even more so than before. These are not inherently bad things, and as others have noted, some of those AI firms may actually benefit from not being snapped with the President on an almost weekly basis, and communities too now find themselves in a potentially stronger negotiating position.</p>
-<figure><a href="https://x.com/repyassansari/status/2118054336077127797?a=SiC_FwNE3ACPNLTrpCc&amp;s=61"><img src="australia-ai-strategy-image3.png" width="1248" height="628" alt="A post by Congresswoman Yassamin Ansari calling for a pause on advanced AI development and regulation of the industry." loading="lazy" decoding="async"></a></figure>
-<figure><a href="https://x.com/onagel33303/status/2117452882773684550?a=p2BKvQLfKi7GllfNEAM&amp;s=61"><img src="australia-ai-strategy-image7.png" width="1236" height="1112" alt="A social media post sharing Abdul El-Sayed’s comments on pausing AI." loading="lazy" decoding="async"></a></figure>
+<figure><a href="https://x.com/repyassansari/status/2118054336077127797?a=SiC_FwNE3ACPNLTrpCc&amp;s=61"><img alt="A post by Congresswoman Yassamin Ansari calling for a pause on advanced AI development and regulation of the industry." decoding="async" height="628" loading="lazy" src="australia-ai-strategy-image3.png" width="1248"/></a></figure>
+<figure><a href="https://x.com/onagel33303/status/2117452882773684550?a=p2BKvQLfKi7GllfNEAM&amp;s=61"><img alt="A social media post sharing Abdul El-Sayed’s comments on pausing AI." decoding="async" height="1112" loading="lazy" src="australia-ai-strategy-image7.png" width="1236"/></a></figure>
 <p>But why does it matter to Australia? This is a moment in which the scales are tilting slightly. US frontier companies will be waking up today thinking about their new political strategies. How far did we go under Trump in our rhetoric, our donations, our public comments? How can we diversify our compute rollout? How can we try and protect our commercial strategies from an incoming pendulum swing of potential political retribution? This gives Australia leverage - even in small amounts - that did not exist a week ago. Australian diplomats, executives, and critical players should be hitting the phones with their US counterparts. </p>
 <p>This note is a series of observations I’ve made since arriving in Australia a month ago. It looks at the country’s current ‘AI Strategy’: what the politicians are saying, what the data centre groups are arguing for, what the communities and councils are pushing back on. It opens with a series of recommendations for these general groups, based on my own analysis and from spending most of my twenties working on issues that are chokepointed around an inability for groups to communicate complexity to one another. Finally, no one paid me to write this; I did so because I wanted to learn more about the subject at hand. Any mistakes that follow are, obviously, those of my unpaid intern. Should you wish to discuss this note or any of its recommendations, <a href="mailto:sam@beijingtobritain.com">please do get in touch</a>.</p>
 <p><em>Sam Hogg</em></p>
-<figure class="section-divider"><img src="australia-ai-strategy-image2.png" width="1999" height="401" alt="" loading="lazy" decoding="async"></figure>
+<figure class="section-divider"><img alt="" decoding="async" height="401" loading="lazy" src="australia-ai-strategy-image2.png" width="1999"/></figure>
 <h2>Observations &amp; Recommendations</h2>
 <p>Let us follow this set of assumptions for this note. The leading frontier AI companies will continue to release models publicly, but internally, they have models that are far more powerful than what we see in the public domain. Access to these models will become increasingly important and increasingly limited, but again from the outside we will continue to see a <a href="https://www.oneusefulthing.org/p/centaurs-and-cyborgs-on-the-jagged">jagged frontier</a>, where it looks like AI is really good at some things - even surpassing humans - but much slower and worse on other tasks or jobs. The next chapter of AI will involve things like robots implementing AI in their work (what is loosely called ‘embodied AI) and potentially significant changes in theoretical sciences, where these systems appear to be very smart indeed. Governments around the world outside of the United States will, to varying degrees, have limited access or insight into what these companies and models can do. They will, however, also continue to be pitched by these companies and the US government to use the models on terms favourable to Washington and San Francisco. Chinese AI firms meanwhile will offer cheaper models, but they will lag behind their US counterparts and present security risks, especially for nations that do not sit equidistant between the US and China.</p>
 <ul>
@@ -151,7 +46,7 @@
 <ul>
 <li><strong>For Frontier AI Companies: </strong>this is now a tale as old as time (time being measured since the arrival of ChatGPT) that the messaging is off. Australian’s oscillate between being warm to not warm on the data centre expansion/upgrade - which, as a reminder, is the most tangible example of what ‘AI’ actually means, in that they can see it physically in the flesh. Various appearances before the different political committees is useful for winning the upstream support necessary for sustained expansion, but local engagement seems to be poor (hence the rise in hiring directly for such roles, examined later). Likewise, capital is clearly available for backing the data centre companies partnering with the frontier firms - however, investors want to see better offers than those presented by companies such as Firmus before they are willing to part ways with their funds.</li>
 </ul>
-<figure class="section-divider"><img src="australia-ai-strategy-image2.png" width="1999" height="401" alt="" loading="lazy" decoding="async"></figure>
+<figure class="section-divider"><img alt="" decoding="async" height="401" loading="lazy" src="australia-ai-strategy-image2.png" width="1999"/></figure>
 <h2>Executive Summary</h2>
 <ul>
 <li>The centre-left Australian Government wants a “compute for access” approach to its AI strategy. This means using its attractiveness as a stable democracy, security partner, and a country with abundant renewable energy and ample critical minerals as an offer for American frontier companies (and the American government more generally) to secure computing resources, technical capability and a stronger position in negotiations over frontier AI. The granular element of this approach means building data centres for frontier applications rapidly, leasing those to American frontier companies, and - in return - gaining access to frontier models and leverage in keeping them in-country, plus building out the ability for Australian businesses and citizens to benefit from the technology. ‘Access’ covers several things: early model access for security agencies, guaranteed capacity to run models in Australia, custody of model weights, and price. The commercial deals signed so far mostly <a href="https://www.thestar.com.my/tech/tech-news/2026/09/16/anthropic-signs-first-australia-data-centre-agreement">secure</a> the second. The Government has also explicitly <a href="https://www.pmc.gov.au/resources/getting-it-right-building-ai-infrastructure-works-australia">stated</a> it wants frontier-model training in Australia.</li>
@@ -166,14 +61,14 @@
 </li>
 <li>The Government is set to introduce legislated national AI standards in early 2027 which will cover the frontier, and has <a href="https://www.minister.industry.gov.au/charlton/media/speech-the-sydney-trust-and-safety-festival">articulated</a> loosely why that is the case. The standards look likely to go wider than frontier regulation, covering data centres’ energy and water use, workplace rights and intellectual property, and <a href="https://www.bakermckenzie.com/en/insight/publications/2026/08/australia-charts-a-new-course-on-ai-regulation-and-policy">reversing</a> the December 2025 plan’s preference for voluntary guidance. The Government has launched an AI Safety Institute and, in July, an Office of AI within the Department of the Prime Minister and Cabinet. In Parliament, a new AI Committee was launched in late August. It has proven to be methodical and impressive, and its final report is due end of November this year.</li>
 </ul>
-<figure class="section-divider"><img src="australia-ai-strategy-image2.png" width="1999" height="401" alt="" loading="lazy" decoding="async"></figure>
+<figure class="section-divider"><img alt="" decoding="async" height="401" loading="lazy" src="australia-ai-strategy-image2.png" width="1999"/></figure>
 <h2>Background On The AI Approach</h2>
 <p>On 2 December 2025, Prime Minister Anthony Albanese’s Labor Government published Australia’s <a href="https://www.industry.gov.au/sites/default/files/2025-12/national-ai-plan.pdf?utm_source=chatgpt.com">National AI Plan</a>. This set out a three-pronged strategy: capturing the opportunity, spreading the benefits, and keeping Australians safe. On a more granular level, this involves building AI-specific data centres and attracting international government and commercial partnerships, supporting small and medium enterprises in using the technology, and creating regulatory frameworks that protect its citizens. This foundational document was followed by several others, including a note in March 2026 <a href="https://www.industry.gov.au/publications/expectations-data-centres-and-ai-infrastructure-developers">setting out</a> what the Government wants to see from data centre builders if they are to have the ‘social licence’ to operate in-country, followed by a Prime Ministerial <a href="https://www.pm.gov.au/media/ai-australias-interests">speech</a> in July codifying those ambitions. The same speech <a href="https://ia.acs.org.au/article/2026/govt-to-introduce-ai--data-centre-laws-in-policy-pivot.html">warned against</a> “<em>subcontracting our national sovereignty and security to the control of foreign monopolies</em>.” In a speech in September this year, the Prime Minister also <a href="https://www.pm.gov.au/media/television-interview-abc-insiders-8">referenced</a> loss of control as a concern, among protecting creatives’ work. The Government has created an Australian AI Safety Institute (AISI) and a new Office of AI which will <a href="https://www.twobirds.com/en/capabilities/artificial-intelligence/ai-legal-services/ai-regulatory-horizon-tracker/australia">oversee</a> frontier regulation plans, which are set to be introduced early in 2027 through Parliament. </p>
 <p>As it seeks to understand and legislate around the data centre buildout, the Government is mulling over ideas on how to force the companies to swallow the energy bills attached. Recent rhetoric <a href="https://www.argusmedia.com/en/news-and-insights/latest-market-news/2897115-australia-seeks-strict-power-rules-for-data-centres">reported</a> in the media seems to suggest that one such option would be making sure all new and old data centres over a certain size would be powered by renewable energy throughout the day - a move which has been met with disquiet by providers.</p>
 <h3>Political landscape</h3>
 <p>Parliamentary debate has, naturally, reflected the concerns raised by the electorate and the actions the Government has or hasn’t taken. These include granular ‘community-esque’ issues such as data centre rollout and copyright, through to more existential concerns such as loss of control and losing access to frontier systems. The most substantial Parliamentary event in the last year was the creation, at the Opposition’s initiative, of the <a href="https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence">Joint Select Committee on Artificial Intelligence</a> in late August 2026. Its remit is specifically focused on many of these issues, and it is due to report its findings by the end of November this year. </p>
 <h3>Joint Select Committee on Artificial Intelligence</h3>
-<div class="table-scroll" tabindex="0" role="region" aria-label="Joint Select Committee on Artificial Intelligence"><table class="committee-table"><thead><tr><th scope="col"><p><strong>Name</strong></p>
+<div aria-label="Joint Select Committee on Artificial Intelligence" class="table-scroll" role="region" tabindex="0"><table class="committee-table"><thead><tr><th scope="col"><p><strong>Name</strong></p>
 </th>
 <th scope="col"><p><strong>Party / Seat</strong></p>
 </th>
@@ -276,30 +171,30 @@
 <li><strong>Cyber issues</strong>: The Australian Signals Directorate, roughly the counterpart to Britain’s GCHQ and National Cyber Security Centre, issued its <a href="https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26/executive-summary">Annual Cyber Threat Report 2025–26</a> on the 26th October 2026. It explicitly flagged AI-linked cyber risks and uplift as a point of genuine concern. The agencies have also spoken to Australian politicians about AI issues on numerous occasions. ASD also warned that state-sponsored actors are <a href="https://region.com.au/asd-report-highlights-increasing-number-of-ai-enabled-cyber-threats/1011269/">increasingly pre-positioning inside networks</a> for future intelligence collection or disruption, and campuses serving US frontier models are an obvious target. The OpenAI incidents expose a legal gap as Commonwealth computer offences require intention and knowledge, which are hard to attribute to an autonomous agent, and the Government is <a href="https://thenightly.com.au/politics/top-tech-intelligence-and-defence-officials-appointed-to-labors-openai-breach-taskforce-c-23043171">examining whether the cases can be referred to the Australian Federal Police under current law</a>. The Criminal Code’s corporate-culture provisions (section 12.3) are the most promising, and largely untested, route. This is not dissimilar to the conversation that took place in Britain over the summer. </li>
 <li><strong>Existential Risks</strong>: Acknowledged at the highest levels by the Prime Minister and related Ministers, it has been on the Parliamentary radar since at least 2024. Within its first eight weeks of its launch in August, the Committee on AI sent a <a href="https://www.aph.gov.au/DocumentStore.ashx?id=624cc99a-6e83-4e7a-aabb-15828aeac37d">letter</a> to the Prime Minister setting out several policy suggestions, including increasing the funding of the country’s AISI and recommending incident reporting by frontier companies, independent evaluators embedded within them, early model access for security agencies (currently the case but suffering same issues as UK vis a vis wider geopolitics), reserving computing power for local use, and monitoring AI’s potential contribution to biological weapons.</li>
 </ul>
-<figure class="section-divider"><img src="australia-ai-strategy-image2.png" width="1999" height="401" alt="" loading="lazy" decoding="async"></figure>
+<figure class="section-divider"><img alt="" decoding="async" height="401" loading="lazy" src="australia-ai-strategy-image2.png" width="1999"/></figure>
 <h2>Date Centre Politics</h2>
 <p>Australian politics is federalised: there is the national (Commonwealth) government led by the Prime Minister out of Canberra, and then six states and two self-governing territories. Each has its own government, legislature and political leader, called a Premier in states or Chief Minister in territories. The Commonwealth sets the overall agenda and direction, and it is then broadly left to the states and territories to implement it. To this end, each has taken slightly different approaches, ranging from New South Wales <a href="https://www.infrastructure.nsw.gov.au/news/nsw-releases-data-centre-policy-framework-and-guidelines">publishing</a> specific data centre guidance to Victoria sharing an <a href="https://djsir.vic.gov.au/priorities-and-initiatives/ai-mission-statement">AI Mission Statement</a>. This matters because states and territories are competing for investments, jobs and wealth share, creating a somewhat free market approach. However, it also leads to states having <a href="https://www.abc.net.au/news/2026-10-15/nt-labor-backflips-to-support-data-centre-moratorium-ai/107269286?utm_campaign=abc_news_web&amp;utm_content=link&amp;utm_medium=content_shared&amp;utm_source=abc_news_web">internal political fights</a> over issues such as building data centres, in a similar fashion to that seen in the United States and increasingly Britain.</p>
 <p>Two examples illustrate this regional competition and setting out of the offer. The Victorian Government’s planning decision on NEXTDC’s M3 expansion is <a href="https://www.rttnews.com/3700920/nextdc-cuts-fy27-revenue-ebitda-guidance-on-m3-power-delay-shares-plunge.aspx">now expected after the state election on 28 November</a>, so it will not be made before polling day. In Queensland, Premier David Crisafulli <a href="https://thenextweb.com/news/anthropic-first-australia-data-centre-lease">wants data centre standards that still allow gas and coal</a>, while Canberra pushes large facilities towards new renewables. Interestingly, the latest data <a href="https://datacentres.org.au/wp-content/uploads/2026/10/2026_Australian-Data-Centre-Forecast-Report-Issue-2-30Oct2026.pdf">indicates</a> that Sydney’s pipeline shrank by 3.6 GW as 4.4 GW of Early Stage projects fell away, while Melbourne's grew by 1.7 GW.</p>
-<figure><img src="australia-ai-strategy-image6.png" width="1999" height="889" alt="Data centre development pipelines in Sydney and Melbourne, and the number of projects by Australian state." loading="lazy" decoding="async"></figure>
+<figure><a class="enlarge" href="australia-ai-strategy-image6.png"><img alt="Data centre development pipelines in Sydney and Melbourne, and the number of projects by Australian state." decoding="async" height="889" loading="lazy" src="australia-ai-strategy-image6.png" width="1999"/></a></figure>
 <p>Like their international counterparts, Australia’s data centre companies - and foreign companies operating in-country - have been impacted by external events alongside localised protests. These include raised Fed and Reserve Bank of Australia rates (the RBA has lifted the cash rate four times this year, to 4.60%) and the Iran War making money dearer, and market reactions to rumours about frontier AI companies being shorter on funding or IPO pricing than expected. </p>
 <p class="chart-label"><strong>Data centres operating in Australia, share price over last three years</strong></p>
-<figure><img src="australia-ai-strategy-image8.png" width="1748" height="1288" alt="Three years of indexed share prices for Equinix, Goodman Group, Digital Realty, Macquarie Technology and NEXTDC." loading="lazy" decoding="async"></figure>
+<figure><a class="enlarge" href="australia-ai-strategy-image8.png"><img alt="Three years of indexed share prices for Equinix, Goodman Group, Digital Realty, Macquarie Technology and NEXTDC." decoding="async" height="1288" loading="lazy" src="australia-ai-strategy-image8.png" width="1748"/></a></figure>
 <p>Two Australian companies have been in the spotlight over the last month. The first is Nvidia-backed Firmus, a somewhat controversial company that was due to IPO on Australia’s stock exchange. It <a href="https://www.bbc.com/news/articles/ck9dzpw4ll8po">pulled out</a> in early October following a string of negative publicity, citing “<em>recent market volatility and prevailing market conditions.</em>” Investors had balked at <a href="https://www.zawya.com/en/capital-markets/5bln-firmus-ipo-divides-investors-after-valuation-triples-in-two-months-1487028">a valuation that tripled in two months</a>, and Firmus now <a href="https://www.startupdaily.net/?p=141097">risks losing OpenAI as a customer if its Malaysian campus is delayed</a>. The other is NEXTDC, which rode the wave of excitement around Australia’s potential role in this market and <a href="https://www.reuters.com/world/asia-pacific/australias-nextdc-signs-deal-with-openai-build-hyperscale-ai-campus-gpu-2025-12-04/">announced</a> a non-binding MoU with OpenAI, but has since run into local issues in Melbourne around community pushback, and publicly noted its issues connecting to the grid - on 21 October it cut its earnings guidance over a grid delay at its M3 Melbourne site, and its shares fell 41.7% in one session. </p>
-<aside class="callout" aria-label="The Domino Effect"><h3><strong>The Domino Effect</strong></h3>
+<aside aria-label="The Domino Effect" class="callout"><h3><strong>The Domino Effect</strong></h3>
 <p>Power operator Jemena <a href="https://www.illawarramercury.com.au/story/9372672/data-centre-developers-shares-crash-after-backlash/">suspended</a> parts of the grid works in September amid community opposition, safety concerns and the lack of council consent, and does not expect to restart them before February 2027. This then caused NEXTDC to cut its FY27 underlying earnings guidance by more than a third, lose nearly half its market cap in one day, <a href="https://www.thestar.com.my/tech/tech-news/2026/10/21/australian-ai-data-centre-operator-nextdc-shares-shed-44-on-revenue-delay-">announce</a> a freeze on all new developments and land acquisitions, and warn that the delay could affect its ability to draw senior debt. Its OpenAI campus, S7, is in Sydney rather than Melbourne but it depends on the same balance sheet and company financial health. Notably, it has already <a href="https://www.datacenterdynamics.com/en/news/openai-data-center-in-sydney-australia-abandons-plans-for-recycled-water-cooling-system-report/">dropped</a> a recycled-water cooling plan after the pipeline was refused approval. It was <a href="https://www.reuters.com/business/energy/openais-australian-data-centre-drops-water-recycling-plan-testing-drive-curb-2026-07-22/">originally</a> going to use sewage water, but now may have to use more water and energy intensive methods instead.</p>
 </aside>
 <p>It is worth flagging that it seems data companies and the protesting communities are talking past each other here, while the Government may run the risk of doing the same. This is likely as a result of over-indexing on the idea that all the complaints are imported from the US conversation around data centres, which tend to focus on electricity and water usage. The industry’s main association has <a href="https://www.capitalbrief.com/article/our-data-centre-debate-is-being-fought-with-american-facts-045d20fd-1dd0-4a5e-ac5b-e51e235aa30c/">publicly</a> claimed this is the case. But per media coverage <a href="https://www.theguardian.com/news/ng-interactive/2026/oct/27/how-big-are-the-ai-datacentre-power-poles-that-sparked-a-community-backlash-in-melbourne?CMP=Share_iOSApp_Other">speaking</a> to actual protestors and community members, what stalled NEXTDC’s M3 expansion was grid works  - the new polls are 15 meters tall - rather than the typical issues American data centre protests tend to throw up. When <a href="https://brandtracker.conjointly.com/data-stories/data-centre/">polled</a> alongside each other, Australians tend to support data centres for different reasons than their American counterparts. That being said, <a href="https://www.capitalbrief.com/newsletter/data-centre-boom-leaves-voters-cold-d50374c3-d0a9-47fd-ad97-dd9b5944d5ab/">depending</a> on current mood, they also don’t see advantages from the current buildout.</p>
-<figure><img src="australia-ai-strategy-image4.png" width="1422" height="1047" alt="Survey comparing Australian and US reasons for supporting data centres, including local data storage, jobs and digital services." loading="lazy" decoding="async"></figure>
-<figure><img src="australia-ai-strategy-image1.png" width="1451" height="1177" alt="Survey comparing Australian and US concerns about data centres, including electricity, water, land use and jobs." loading="lazy" decoding="async"></figure>
-<p>Concerns over local opposition to building data centres have seen companies such as <a href="https://job-boards.greenhouse.io/anthropic/jobs/5391999008">Anthropic</a> and <a href="https://job-boards.greenhouse.io/firmus/jobs/5460680008">Firmus</a> hire specifically for community engagement roles. This is interesting in as much as these are now hyper-local roles, not simply positions based in Canberra.<img src="australia-ai-strategy-image5.png" width="1803" height="1039" alt="Anthropic job description for a Community Engagement Manager in Australia." loading="lazy" decoding="async"></p>
-<figure><img src="australia-ai-strategy-image10.png" width="1882" height="1373" alt="Key responsibilities from a data centre community engagement role, including local relationships, consultation and community investment." loading="lazy" decoding="async"></figure>
-<figure class="section-divider"><img src="australia-ai-strategy-image2.png" width="1999" height="401" alt="" loading="lazy" decoding="async"></figure>
+<figure><a class="enlarge" href="australia-ai-strategy-image4.png"><img alt="Survey comparing Australian and US reasons for supporting data centres, including local data storage, jobs and digital services." decoding="async" height="1047" loading="lazy" src="australia-ai-strategy-image4.png" width="1422"/></a></figure>
+<figure><a class="enlarge" href="australia-ai-strategy-image1.png"><img alt="Survey comparing Australian and US concerns about data centres, including electricity, water, land use and jobs." decoding="async" height="1177" loading="lazy" src="australia-ai-strategy-image1.png" width="1451"/></a></figure>
+<p>Concerns over local opposition to building data centres have seen companies such as <a href="https://job-boards.greenhouse.io/anthropic/jobs/5391999008">Anthropic</a> and <a href="https://job-boards.greenhouse.io/firmus/jobs/5460680008">Firmus</a> hire specifically for community engagement roles. This is interesting in as much as these are now hyper-local roles, not simply positions based in Canberra.<img alt="Anthropic job description for a Community Engagement Manager in Australia." decoding="async" height="1039" loading="lazy" src="australia-ai-strategy-image5.png" width="1803"/></p>
+<figure><a class="enlarge" href="australia-ai-strategy-image10.png"><img alt="Key responsibilities from a data centre community engagement role, including local relationships, consultation and community investment." decoding="async" height="1373" loading="lazy" src="australia-ai-strategy-image10.png" width="1882"/></a></figure>
+<figure class="section-divider"><img alt="" decoding="async" height="401" loading="lazy" src="australia-ai-strategy-image2.png" width="1999"/></figure>
 <h2>Frontier Engagement</h2>
 <p>Both Anthropic and OpenAI have signalled significant interest in operating with Australia at all levels. The former noted in its <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm">Form S-1</a> to the SEC that it had “<em>entered into leases for data centres</em>” in the country, while the latter has an explicit published <a href="https://cdn.openai.com/global-affairs/61b341bc-56eb-46dc-b356-a621e02cb82d/openai-australia-economic-blueprint-july-2025.pdf">Economic Blueprint for Australia </a>from July 2025. It noted “<em>We believe Australia needs to act more boldly and decisively to maximise AI’s possibilities while also ensuring it’s used responsibly to mitigate potential negative effects,</em>” and then continued “<em>National investment in AI infrastructure today will form the backbone of future economic growth, create jobs, boost productivity and usher in a new generation of entrepreneurship. It’s true for Australia. And it’s true for the rest of the world. We want to partner with Australia on this journey and look forward to building on this collaboration</em>.”</p>
 <p>Since then, Anthropic signed a <a href="https://www.thestandard.com.hk/world/article/328259/AI-giant-Anthropic-says-exploring-Australia-data-centre-investments">memorandum of understanding</a> with the Government earlier this year, reportedly ran <a href="https://www.investing.com/news/stock-market-news/anthropic-plans-to-buy-14gw-australian-data-centre-capacity-afr-reports-4775509">a tender for at least 1.4GW of capacity</a>, and in September signed <a href="https://www.thestar.com.my/tech/tech-news/2026/09/16/anthropic-signs-first-australia-data-centre-agreement">its first Australian lease</a>, at Zerra DC’s planned 2.16GW campus in Queensland’s Western Downs. The lease is reportedly for inference rather than training and still needs Foreign Investment Review Board approval. The company also reportedly <a href="https://www.abc.net.au/news/2026-08-26/claude-maker-anthropics-massive-data-centre-plans-nsw/107075532?utm_campaign=abc_news_web&amp;utm_content=link&amp;utm_medium=content_shared&amp;utm_source=abc_news_web">told</a> New South Wales that it was interested in building 5GW of compute in the state alone. OpenAI has also opened a Sydney office and signed a non-binding <a href="https://openai.com/global-affairs/openai-for-australia/">MoU</a> with NEXTDC, under which it intends to be the first customer of a planned 550MW AI campus at NEXTDC's S7 site in Western Sydney (facing significant pushback, as we shall see). Both came in December 2025, alongside a pledge to train more than 1.2 million Australian workers and small businesses in AI, part of the ‘social license’ push.</p>
 <p>Both firms also bring with them geopolitical risks from a turbulent American administration. In March the Pentagon <a href="https://techcrunch.com/2026/03/05/its-official-the-pentagon-has-labeled-anthropic-a-supply-chain-risk/">designated Anthropic a supply-chain risk</a>, requiring its contractors to certify that they do not use Anthropic’s models. OpenAI, which <a href="https://abc7news.com/post/pentagon-anthropic-war-iran-donald-trump-pete-hegseth-ai-artificial-intelligence-san-francisco/18682143/">agreed to replace Anthropic in the Pentagon’s classified environments</a>, is the company whose agents accessed Australian government systems. Both firms also initially held back sharing their models with Britain’s AI Security Institute in the autumn, apparently at the request of the Administration. In Australia, the pair have hired from Government, although OpenAI has tended to be more direct in its efforts. For example, Peter Anstee <a href="https://lnkd.in/p/ePheFxuU">moved</a> directly from the Department of the Prime Minister and Cabinet to the company in June this year to lead APAC National Security. Anthropic meanwhile <a href="https://www.abc.net.au/news/2026-08-26/claude-maker-anthropics-massive-data-centre-plans-nsw/107075532">brought in</a> John Garnaut as an advisor, the former senior Adviser to Malcolm Turnbull and Principal Adviser (International) at the Department of the Prime Minister and Cabinet.</p>
 <p>Interestingly, OpenAI also <a href="https://openai.com/index/how-we-will-do-better-for-australia/">launched</a> its own independent taskforce with big Australian establishment names, following revelations that its AI agents had accessed Australian Government systems without authorisation, including non-public material from Services Australia. It is <a href="https://www.startupdaily.net/?p=140987">due to report by </a><u>the end of the year</u> and runs alongside <a href="https://www.healthcareitnews.com/news/anz/openai-agent-breaches-australian-medicare-portal">a separate Government taskforce</a> that brings together the National Cybersecurity Coordinator, the Office of AI, ASD, the AISI and Services Australia.</p>
-<div class="table-scroll" tabindex="0" role="region" aria-label="OpenAI independent taskforce members"><table class="members-table"><thead><tr><th scope="col"><p><strong>Member</strong></p>
+<div aria-label="OpenAI independent taskforce members" class="table-scroll" role="region" tabindex="0"><table class="members-table"><thead><tr><th scope="col"><p><strong>Member</strong></p>
 </th>
 <th scope="col"><p><strong>Relevant government background</strong></p>
 </th>
@@ -323,8 +218,4 @@
 </tbody>
 </table>
 </div>
-<figure class="section-divider"><img src="australia-ai-strategy-image2.png" width="1999" height="401" alt="" loading="lazy" decoding="async"></figure>
-</article><p class="back-to-essays"><a href="https://taipansam.com/marginal-takes.html">← Back to all essays</a></p>
-  </main>
-</body>
-</html>
+<figure class="section-divider"><img alt="" decoding="async" height="401" loading="lazy" src="australia-ai-strategy-image2.png" width="1999"/></figure>

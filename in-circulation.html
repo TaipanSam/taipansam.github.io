@@ -1,133 +1,47 @@
-<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>In Circulation – Sam Hogg</title>
-  <meta name="description" content="Where Sam Hogg’s work on AI, geopolitics and UK policy has been cited, discussed and put to use. Research citations, media coverage, parliamentary evidence and social commentary.">
-  <link rel="canonical" href="https://taipansam.com/in-circulation.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="In Circulation – Sam Hogg">
-  <meta property="og:description" content="Where my work has been cited, discussed and put to use.">
-  <meta property="og:url" content="https://taipansam.com/in-circulation.html">
-  <meta name="color-scheme" content="light">
-  <style>
-    :root { color-scheme:light; --ink:#161616; --quiet:#595955; --rule:#dcdcd8; --fine:#e9e9e6; }
-    * { box-sizing:border-box; }
-    html { scroll-padding-top:1.25rem; }
-    body { margin:0; padding:32px 20px 48px; background:#fff; color:var(--ink); font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    .wrap { max-width:720px; margin:auto; }
-    a { color:inherit; text-underline-offset:.19em; text-decoration-color:#a3a39d; }
-    a:hover { text-decoration-color:currentColor; }
-    a:focus-visible, summary:focus-visible { outline:2px solid var(--ink); outline-offset:4px; border-radius:1px; }
-    .skip { position:absolute; left:16px; top:-5rem; padding:8px 12px; background:var(--ink); color:white; }
-    .skip:focus { top:8px; }
-    .site-header { margin:0 0 48px; }
-    .brand { margin:0 0 14px; font-weight:650; letter-spacing:-.015em; }
-    .brand a, .nav a { text-decoration:none; }
-    .nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.95rem; }
-    .nav a:hover, .nav [aria-current="page"] { text-decoration:underline; text-decoration-color:currentColor; }
-    h1,h2,h3,p { margin:0; }
-    h1 { font-size:clamp(2.35rem,6vw,3.15rem); line-height:1.09; letter-spacing:-.05em; font-weight:650; }
-    .subtitle { margin:12px 0 6px; font-size:1.08rem; color:var(--quiet); }
-    .archive-jump { font-size:.9rem; }
-    #selected { margin-top:42px; }
-    .eyebrow { font-size:.875rem; font-weight:600; color:var(--quiet); margin-bottom:11px; }
-    .spotlight { border-top:1px solid var(--rule); padding:19px 0 23px; }
-    .spotlight h3 { font-size:clamp(1.26rem,3.6vw,1.55rem); line-height:1.25; letter-spacing:-.03em; font-weight:600; max-width:39rem; text-wrap:pretty; }
-    .spotlight p:not(.sources) { margin-top:8px; max-width:43rem; }
-    .sources { font-size:.9rem; line-height:1.75; margin-top:7px; overflow-wrap:anywhere; }
-    #archive { margin-top:29px; }
-    #archive-heading { font-size:1.65rem; font-weight:600; letter-spacing:-.04em; margin-bottom:13px; }
-    details > summary { list-style:none; cursor:pointer; }
-    details > summary::-webkit-details-marker { display:none; }
-    .archive-group { border-top:1px solid var(--rule); }
-    .archive-group:last-child { border-bottom:1px solid var(--rule); }
-    .archive-group > summary, .supplement > summary, .subgroup > summary { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
-    .archive-group > summary { padding:16px 3px 16px 0; font-weight:600; font-size:1.1rem; letter-spacing:-.015em; }
-    summary::after { content:""; width:.5rem; height:.5rem; flex:none; margin:0 4px 4px 0; border:solid var(--quiet); border-width:0 1.5px 1.5px 0; transform:rotate(45deg); }
-    details[open] > summary::after { transform:rotate(225deg); margin-bottom:-4px; }
-    summary:hover > span { text-decoration:underline; text-underline-offset:.2em; }
-    .records { list-style:none; padding:0; margin:0; }
-    .record { border-top:1px solid var(--fine); padding:17px 0 19px; overflow-wrap:anywhere; }
-    .record h3 { font-size:1.09rem; line-height:1.4; letter-spacing:-.018em; font-weight:620; margin-bottom:5px; }
-    .record p { max-width:44rem; }
-    .record .meta, .record .note { margin-top:6px; font-size:.875rem; line-height:1.6; color:var(--quiet); }
-    .record .sources { margin-top:4px; }
-    .evidence { margin-top:10px; padding-left:12px; border-left:2px solid var(--rule); font-size:.9rem; }
-    .evidence p + p { margin-top:2px; color:var(--quiet); }
-    .code { margin-left:4px; color:var(--quiet); font-size:.875rem; }
-    .group-note { font-size:.9rem; color:var(--quiet); margin:0 0 14px; }
-    .subgroup { border-top:1px solid var(--fine); }
-    .subgroup > summary { padding:14px 4px 14px 0; font-size:.95rem; font-weight:560; }
-    .subgroup .records { padding-left:1rem; border-left:1px solid var(--fine); }
-    .subgroup .record:first-child { border-top:0; }
-    .more { margin-top:24px; }
-    .supplement > summary { justify-content:flex-start; width:fit-content; min-height:44px; padding:8px 4px 8px 0; gap:.65rem; font-size:.95rem; }
-    .supplement > summary span { text-decoration:underline; text-decoration-color:#a3a39d; text-underline-offset:.2em; }
-    .supplement > summary::after { width:.37rem; height:.37rem; }
-    footer { margin-top:32px; border-top:1px solid var(--rule); padding-top:16px; color:var(--quiet); font-size:.875rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px 18px; }
-    @media(max-width:600px) {
-      body { padding:24px 18px 32px; }
-      .site-header { margin-bottom:36px; }
-      .nav { gap:6px 14px; font-size:.9rem; }
-      #selected { margin-top:30px; }
-      .spotlight { padding:16px 0 18px; }
-      .subgroup .records { padding-left:.65rem; }
-    }
-    @media print {
-      .skip, .nav, .archive-jump, footer a, summary::after { display:none; }
-      body { padding:0; font-size:10pt; }
-      .site-header { margin-bottom:18px; }
-      .record,.spotlight { break-inside:avoid; }
-      details::details-content { display:contents; }
-    }
-  </style>
-  <link rel="stylesheet" href="/typography.css">
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="wrap">
-    <header class="site-header">
-      <p class="brand"><a href="/">Sam Hogg</a></p>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="/">Home</a>
-        <a href="/marginal-takes.html">Marginal Takes</a>
-        <a href="/artificial-friction.html">Artificial Friction</a>
-        <a href="/in-circulation.html" aria-current="page">In Circulation</a>
-      </nav>
-    </header>
-    <main id="main">
-      <h1>In Circulation</h1>
-      <p class="subtitle">Where my work has been cited, discussed and put to use.</p>
-      <a class="archive-jump" href="#archive">Browse the archive</a>
-      <section id="selected" aria-labelledby="selected-heading">
-        <h2 id="selected-heading" class="eyebrow">Selected uses</h2>
+---
+layout: "letterhead"
+kind: "circulation"
+title: "In Circulation"
+browser_title: "In Circulation – Sam Hogg"
+description: "Where Sam Hogg’s work on AI, geopolitics and UK policy has been cited, discussed and put to use. Research citations, media coverage, parliamentary evidence and social commentary."
+share_title: "In Circulation – Sam Hogg"
+share_description: "Where my work has been cited, discussed and put to use."
+---
+<p class="standfirst">Where my work has been cited, discussed and put to use.</p>
+<section aria-labelledby="selected-heading" id="selected">
+<div class="index-title"><h2 class="eyebrow" id="selected-heading">Selected uses</h2><a class="archive-jump" href="#archive">Browse the archive</a></div>
 <article class="spotlight" id="bukele">
-  <h3>Nayib Bukele shares my post about him</h3>
-  <p>What do El Salvador’s president and New York’s Zohran Mamdani have in common? In <i>2026: A Letter</i>, I argued that both give voters the impression that they act on their ideas. Bukele reposted my link to that passage on X.</p>
-  <p class="sources"><a href="/2026-a-letter/#on-definitive-choices-bukele-and-mamdani">Read the passage</a> · <a href="https://x.com/discoplomacy/status/2137282295426126307">My post</a> · <a href="https://www.teapaw.org/nayibbukele/reposts?cursor=DAABCgABHaliRJd__-oKAAIdqTmwjZYgsQgAAwAAAAIAAA#:~:text=Pleased%20to%20see%20Bukele%20discourse">Bukele’s repost (public mirror)</a> · <a href="https://www.teapaw.org/discoplomacy/status/2137282295426126307/retweets">Repost list</a></p>
+<h3>Nayib Bukele shares my post about him</h3>
+<p>What do El Salvador’s president and New York’s Zohran Mamdani have in common? In <i>2026: A Letter</i>, I argued that both give voters the impression that they act on their ideas. Bukele reposted my link to that passage on X.</p>
+<div class="sources"><a href="/2026-a-letter/#on-definitive-choices-bukele-and-mamdani">Read the passage</a><details class="extra-sources"><summary>Sources</summary><div class="linktray"><a href="https://x.com/discoplomacy/status/2137282295426126307">My post</a><a href="https://www.teapaw.org/nayibbukele/reposts?cursor=DAABCgABHaliRJd__-oKAAIdqTmwjZYgsQgAAwAAAAIAAA#:~:text=Pleased%20to%20see%20Bukele%20discourse">Bukele’s repost (public mirror)</a><a href="https://www.teapaw.org/discoplomacy/status/2137282295426126307/retweets">Repost list</a></div></details></div>
 </article>
 <article class="spotlight">
-  <h3>Should the Foreign Office teach Mandarin to tech specialists, or technology to Mandarin speakers?</h3>
-  <p>Dame Emily Thornberry put that question to Sir Oliver Robbins, the Foreign Office’s most senior civil servant. The Oxford China Policy Lab credits it to a recommendation Kayla Blomquist and I made in our evidence to the Foreign Affairs Committee.</p>
-  <p class="sources"><a href="https://committees.parliament.uk/oralevidence/16274/html/#:~:text=are%20you%20going%20to%20be%20recruiting%20tech%20experts">Read the exchange</a> · <a href="https://committees.parliament.uk/writtenevidence/141438/html/">Our written evidence</a> · <a href="https://ocpl.substack.com/p/ocpls-2025-the-year-in-review">The Lab’s account</a></p>
+<h3>Should the Foreign Office teach Mandarin to tech specialists, or technology to Mandarin speakers?</h3>
+<p>Dame Emily Thornberry put that question to Sir Oliver Robbins, the Foreign Office’s most senior civil servant. The Oxford China Policy Lab credits it to a recommendation Kayla Blomquist and I made in our evidence to the Foreign Affairs Committee.</p>
+<div class="sources"><a href="https://committees.parliament.uk/oralevidence/16274/html/#:~:text=are%20you%20going%20to%20be%20recruiting%20tech%20experts">Read the exchange</a><details class="extra-sources"><summary>Sources</summary><div class="linktray"><a href="https://committees.parliament.uk/writtenevidence/141438/html/">Our written evidence</a><a href="https://ocpl.substack.com/p/ocpls-2025-the-year-in-review">The Lab’s account</a></div></details></div>
 </article>
 <article class="spotlight">
-  <h3>Why did the Foreign Secretary go to Shenzhen?</h3>
-  <p>I told <i>Nikkei Asia</i> that Yvette Cooper’s stop in Shenzhen showed how important AI had become to British and Chinese diplomats. Guancha journalist Zhang Jingjuan picked up the observation for a Chinese readership on <i>The Paper</i>.</p>
-  <p class="sources"><a href="https://asia.nikkei.com/politics/international-relations/uk-defends-china-engagement-seeks-to-unblock-india-trade-deal">Nikkei Asia</a> · <a href="https://m.thepaper.cn/newsDetail_forward_33337567">Guancha’s coverage in Chinese</a></p>
+<h3>Why did the Foreign Secretary go to Shenzhen?</h3>
+<p>I told <i>Nikkei Asia</i> that Yvette Cooper’s stop in Shenzhen showed how important AI had become to British and Chinese diplomats. Guancha journalist Zhang Jingjuan picked up the observation for a Chinese readership on <i>The Paper</i>.</p>
+<p class="sources"><a href="https://asia.nikkei.com/politics/international-relations/uk-defends-china-engagement-seeks-to-unblock-india-trade-deal">Nikkei Asia</a> · <a href="https://m.thepaper.cn/newsDetail_forward_33337567">Guancha’s coverage in Chinese</a></p>
 </article>
 <article class="spotlight">
-  <h3>What could an Australian prime minister actually do about frontier AI?</h3>
-  <p>Daniel Kokotajlo, executive director of the AI Futures Project, proposed that Australia declare an AI emergency. I asked what Canberra could achieve if Washington refused access to American models. He replied on LessWrong, and Paradigm 3 covered our exchange.</p>
-  <p class="sources"><a href="https://www.lesswrong.com/posts/cxuzALcmucCndYv4a?commentId=LENbEGhKwMaiWjaSB">Read our exchange</a> · <a href="https://www.paradigm3.org/news/newsletter-11-17">Paradigm 3’s account</a></p>
+<h3>What could an Australian prime minister actually do about frontier AI?</h3>
+<p>Daniel Kokotajlo, executive director of the AI Futures Project, proposed that Australia declare an AI emergency. I asked what Canberra could achieve if Washington refused access to American models. He replied on LessWrong, and Paradigm 3 covered our exchange.</p>
+<p class="sources"><a href="https://www.lesswrong.com/posts/cxuzALcmucCndYv4a?commentId=LENbEGhKwMaiWjaSB">Read our exchange</a> · <a href="https://www.paradigm3.org/news/newsletter-11-17">Paradigm 3’s account</a></p>
 </article>
-      </section>
-      <section id="archive" aria-labelledby="archive-heading">
-        <h2 id="archive-heading">Archive</h2>
+</section>
+<div class="case-index">
+<section id="archive" aria-labelledby="archive-heading">
+  <div class="index-title"><h2 id="archive-heading">Archive</h2><a href="#selected">Selected uses</a></div>
+  <div class="searchrow" role="search" hidden>
+    <label for="look">Find</label>
+    <input type="search" id="look" autocomplete="off" placeholder="Name, title or publication" aria-label="Search the archive">
+    <button type="button" id="clear" hidden>Clear</button>
+  </div>
+  <p class="result" role="status" hidden></p>
 <details class="archive-group" id="parliament">
-  <summary><span id="parliament-heading">Parliament &amp; policy</span></summary>
+  <summary><span id="parliament-heading">Parliament &amp; policy</span><span class="total">11</span></summary>
 <ul class="records">
 <li class="record" id="china-economy-evidence">
   <h3>MPs cite my evidence six times in their report on China and the UK economy</h3>
@@ -190,7 +104,7 @@
   <p class="sources"><a href="https://publications.parliament.uk/pa/cm5803/cmselect/cmfaff/882/report.html">Read the report</a></p>
   <div class="evidence"><p>Written evidence · <a href="https://committees.parliament.uk/writtenevidence/113834/html/">Update to the Integrated Review</a> <span class="code">IRR0006</span></p><p>Joint Beijing to Britain / OCPL submission with Kayla Blomquist and Scott Singer.</p></div>
 </li>
-</ul><details class="subgroup"><summary>Other submissions and public records</summary>
+</ul><details class="subgroup"><summary>Other submissions and public records<span class="total">3</span></summary>
 <ul class="records">
 <li class="record">
   <h3>Science diplomacy</h3>
@@ -214,7 +128,7 @@
 </details>
 </details>
 <details class="archive-group" id="research">
-  <summary><span id="research-heading">Research &amp; ideas</span></summary>
+  <summary><span id="research-heading">Research &amp; ideas</span><span class="total">28</span></summary>
 <ul class="records">
 <li class="record" id="middle-powers-ai">
   <h3>Daniel Kokotajlo and I debate Australia’s options on frontier AI</h3>
@@ -372,7 +286,7 @@
   <p class="meta">British Chamber of Commerce in China · 30 August 2022 · Business analysis</p>
   <p class="sources"><a href="https://britishchamber.cn/uk-china-post-brexit-trade-relations/">UK–China post-Brexit trade relations</a></p>
 </li>
-</ul><details class="subgroup"><summary>Appointments and partnerships</summary>
+</ul><details class="subgroup"><summary>Appointments and partnerships<span class="total">4</span></summary>
 <ul class="records">
 <li class="record" id="young-china-watchers-judging">
   <h3>Judging essays on US–China cooperation on AI safety</h3>
@@ -403,7 +317,7 @@
 </details>
 </details>
 <details class="archive-group" id="media">
-  <summary><span id="media-heading">Press &amp; broadcast</span></summary>
+  <summary><span id="media-heading">Press &amp; broadcast</span><span class="total">38</span></summary>
 <ul class="records">
 <li class="record">
   <h3>Discussing export controls and AI security on ETN</h3>
@@ -652,7 +566,7 @@
 </ul>
 </details>
 <details class="archive-group" id="social">
-  <summary><span id="social-heading">Newsletters &amp; social commentary</span></summary>
+  <summary><span id="social-heading">Newsletters &amp; social commentary</span><span class="total">108</span></summary>
 <p class="group-note">Includes posts from @discoplomacy, @EditorBTB, @BeijingToBrit and the British Diplomacy Tracker.</p><ul class="records">
 <li class="record" id="vagabond-south-sudan">
   <h3>A Forward Deployed Vagabond’s guide to giving</h3>
@@ -916,7 +830,7 @@
   <p class="meta">Bill Bishop · Review published 4 May 2022 · Recommendation recorded by Tertulia</p>
   <p class="sources"><a href="https://tertulia.com/voices/bill-bishop-books#:~:text=The%20Avoidable%20War%3A%20what%20lessons">Bishop’s recommendation</a> · <a href="https://beijingtobritain.substack.com/p/the-avoidable-war-what-lessons-can">My review</a></p>
 </li>
-</ul><details class="subgroup"><summary>Community discussions and reshares</summary>
+</ul><details class="subgroup"><summary>Community discussions and reshares<span class="total">36</span></summary>
 <ul class="records">
 <li class="record" id="bukele-repost">
   <h3>Nayib Bukele reposts a link to my year-end letter</h3>
@@ -1141,7 +1055,7 @@
   <p class="sources"><a href="https://tw.forumosa.com/t/china-is-picking-quarrels-and-provoking-trouble/213655?page=9">Beijing to Britain in a discussion of China policy</a></p>
 </li>
 </ul>
-</details><details class="subgroup"><summary>Techmeme selections</summary>
+</details><details class="subgroup"><summary>Techmeme selections<span class="total">29</span></summary>
 <ul class="records">
 <li class="record">
   <h3>Jensen Huang’s departure from Nvidia</h3>
@@ -1297,7 +1211,7 @@
       </section>
       <section class="more" aria-label="Writing and speaking">
 <details class="supplement" id="writing">
-  <summary><span id="writing-heading">Writing elsewhere</span></summary>
+  <summary><span id="writing-heading">Writing elsewhere</span><span class="total">8</span></summary>
 <ul class="records">
 <li class="record" id="arguably-china-experts">
   <h3>Britain can’t do China policy without China experts</h3>
@@ -1353,7 +1267,7 @@
 </ul>
 </details>
 <details class="supplement" id="events">
-  <summary><span id="events-heading">Talks &amp; panels</span></summary>
+  <summary><span id="events-heading">Talks &amp; panels</span><span class="total">8</span></summary>
 <ul class="records">
 <li class="record">
   <h3>Speaking at Cambridge on AI and US–China competition</h3>
@@ -1408,34 +1322,5 @@
 </ul>
 </details>
       </section>
-    </main>
-    <footer>
-      <span>Sam Hogg</span>
-      <span>Updated <time datetime="2026-12-28">28 December 2026</time></span>
-      <a href="#main">Back to top ↑</a>
-    </footer>
-  </div>
-
-<script>
-  function showLinkedEntry() {
-    const id = location.hash.slice(1);
-    if (!id) return;
-    const entry = document.getElementById(id);
-    if (!entry) return;
-    let group = entry.closest('details');
-    let opened = false;
-    while (group) {
-      if (!group.open) {
-        group.open = true;
-        opened = true;
-      }
-      group = group.parentElement.closest('details');
-    }
-    if (opened) entry.scrollIntoView();
-  }
-  window.addEventListener('hashchange', showLinkedEntry);
-  showLinkedEntry();
-</script>
-
-</body>
-</html>
+<p class="updated">Updated <time datetime="2026-12-28">28 December 2026</time></p>
+</div>
