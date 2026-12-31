@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.browser_title | default: page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="author" content="Sam Hogg">
+  <link rel="canonical" href="https://taipansam.com{{ page.url }}">
+  <link rel="alternate" type="application/rss+xml" title="Marginal Takes by Sam Hogg" href="/notes.xml">
+  <meta property="og:title" content="{{ page.share_title | default: page.title | escape }}">
+  <meta property="og:description" content="{{ page.share_description | default: page.description | escape }}">
+  <meta property="og:type" content="{% if page.kind == 'essay' %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="https://taipansam.com{{ page.url }}">
+  {% if page.image %}<meta property="og:image" content="{{ page.image | escape }}">{% endif %}
+  {% if page.image_alt %}<meta property="og:image:alt" content="{{ page.image_alt | escape }}">{% endif %}
+  {% if page.issued.size == 10 %}<meta property="article:published_time" content="{{ page.issued }}">{% endif %}
+  <link rel="preload" href="/letterhead-courier-prime.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/letterhead-courier-prime-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/letterhead.css">
+  {{ page.extra_head }}
+  <link rel="stylesheet" href="/letterhead-inside.css">
+  <script defer src="/letterhead-inside.js"></script>
+</head>
+<body id="top" class="reading single">
+<svg class="filters" aria-hidden="true" width="0" height="0"><filter id="printed" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".54" numOctaves="2" result="noise" seed="87"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1.45" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main"><div class="study"><div class="frame">
+<div class="paper letterhead {{ page.kind }}">
+<svg class="staple" aria-hidden="true" viewBox="0 0 56 21" fill="none"><path d="M7 13l1 3 39-7 -1-3z" fill="#272624"/><path d="M8 13.7l37.5-6.5" stroke="#898886" stroke-width="1.4"/><path d="M8 13l38-6.6" stroke="#faf9f5" stroke-width=".7"/><path d="M7 11l-1 4 3 2 1-5M45 6l1 5 3-2-2-5" fill="#211e1a"/></svg><i class="rim" aria-hidden="true"></i>
+<header class="heading">
+  <a class="insignia" aria-label="Sam Hogg, home" href="/"><span class="seal" aria-hidden="true"><img src="/frog.jpg" alt="" width="997" height="450"></span></a>
+  {% if page.kind == 'essay' %}
+    <a class="name" href="/">Sam Hogg</a>
+    <a class="motto" href="/marginal-takes.html">Marginal Takes</a>
+  {% else %}
+    <h1>{{ page.title | escape }}</h1>
+    <a class="motto" href="/">Sam Hogg</a>
+  {% endif %}
+  {% if page.kind == 'circulation' %}
+    <a class="stamp" href="/marginal-takes.html"><span>Marginal Takes</span></a>
+  {% else %}
+    <a class="stamp" href="/in-circulation.html"><span>In Circulation</span></a>
+  {% endif %}
+</header>
+{% if page.kind == 'essay' %}
+<article class="story" aria-labelledby="article-title">
+  <dl class="memo-meta">
+    <dt>From:</dt><dd><b>Sam Hogg</b> <svg class="initials" aria-hidden="true" viewBox="0 0 110 64" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="2.2" d="M42 15C57 0 25 14 16 26 9 36 51 23 45 33 43 38 33 43 20 47S3 46 10 41M36 50C49 40 69 7 64 5 60 3 42 45 44 49S68 32 82 9C76 11 61 45 62 52 65 56 73 42 84 38"/>
+<path stroke-width="1.1" d="M11 52Q65 35 101 33M46 39C71 28 82 27 88 28M44 47C51 38 64 10 64 6M73 16Q60 45 62 52M18 28Q36 27 43 31"/>
+</svg></dd>
+    <dt>Subject:</dt><dd><h1 id="article-title">{{ page.title | escape }}</h1></dd>
+  </dl>
+  {% if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+  <div class="dateline">
+    <time datetime="{{ page.issued }}">{{ page.issue_label | escape }}</time>
+    {% if page.footnotes %}<a href="#{{ page.footnotes }}">Footnotes</a>{% endif %}
+  </div>
+  <div class="text">
+    {{ content }}
+  </div>
+</article>
+{% else %}
+  {{ content }}
+{% endif %}
+<footer class="colophon">
+  <nav aria-label="Site">
+    <a href="/">Home</a>
+    <a href="/marginal-takes.html"{% if page.kind == 'takes' %} aria-current="page"{% endif %}>Marginal Takes</a>
+    <a href="/in-circulation.html"{% if page.kind == 'circulation' %} aria-current="page"{% endif %}>In Circulation</a>
+    <a href="/artificial-friction.html">Artificial Friction</a>
+  </nav>
+  <div><a href="/#subscribe">Get new notes by email</a><a href="#top">Back to top</a></div>
+</footer>
+</div>
+</div></div></main>
+{% if page.viewer %}
+<dialog id="viewer" aria-label="Illustration">
+  <div><a id="original" target="_blank" rel="noopener">Full size</a><button type="button" id="close-viewer">Close</button></div>
+  <img alt="">
+</dialog>
+{% endif %}
+</body>
+</html>
