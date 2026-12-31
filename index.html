@@ -1,3 +1,17 @@
+---
+layout: null
+# The older November essays predate the structured Marginal Takes list.
+earlier:
+  - title: "On British Adventuring and Eccentrics"
+    path: /british-adventuring-and-eccentrics.html
+    month: "2026-11"
+  - title: "How to Talk to Politicians"
+    path: /how-to-talk-to-politicians.html
+    month: "2026-11"
+  - title: "Australia’s AI Strategy Can Work"
+    path: /australia-ai-strategy.html
+    month: "2026-11"
+---
 <!doctype html>
 <html lang="en-GB">
 <head>
@@ -6,45 +20,48 @@
   <title>Sam Hogg</title>
   <meta name="description" content="I think, write, and advise on China, emerging technologies, and foreign policy for politicians, diplomats, and leaders.">
   <link rel="alternate" type="application/rss+xml" title="Marginal Takes by Sam Hogg" href="/notes.xml">
-  <link rel="stylesheet" href="/home.css">
-  <link rel="stylesheet" href="/typography.css">
+  <link rel="canonical" href="https://taipansam.com/">
+  <link rel="preload" as="font" crossorigin href="/letterhead-courier-prime.woff2" type="font/woff2">
+  <link rel="stylesheet" href="/letterhead.css">
 </head>
-<body>
-<main>
-<header>
-<h1>Sam Hogg</h1>
-<p class="sh-motto"><a href="/forward-deployed-vagabond.html">Forward Deployed Vagabond</a></p>
-<p class="sh-intro">I think, write, and advise on China, emerging technologies, and foreign policy for politicians, diplomats, and leaders.</p>
-<p class="sh-availability">I’m currently in Sydney and taking on <a href="mailto:sam@beijingtobritain.com?subject=Project%20enquiry">freelance research, writing and consulting work</a>.</p>
+<body class="single">
+<svg class="filters" aria-hidden="true" width="0" height="0"><filter id="printed" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".54" numOctaves="2" result="noise" seed="87"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1.45" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main><div class="study"><div class="frame"><article class="paper letterhead">
+<svg class="staple" aria-hidden="true" viewBox="0 0 56 21" fill="none"><path d="M7 13l1 3 39-7 -1-3z" fill="#272624"/><path d="M8 13.7l37.5-6.5" stroke="#898886" stroke-width="1.4"/><path d="M8 13l38-6.6" stroke="#faf9f5" stroke-width=".7"/><path d="M7 11l-1 4 3 2 1-5M45 6l1 5 3-2-2-5" fill="#211e1a"/></svg><i class="rim" aria-hidden="true"></i>
+<header class="heading">
+ <span class="seal" aria-hidden="true"><img src="/frog.jpg" alt="" width="997" height="450"></span>
+ <h1>Sam Hogg</h1>
+ <a href="/forward-deployed-vagabond.html" class="motto">Forward Deployed Vagabond</a>
+ <a href="/in-circulation.html" class="stamp"><span>In Circulation</span></a>
 </header>
-<div class="sh-body">
-<div>
-<section><h2>Selected writing</h2><ul>
-<li><a href="/how-to-talk-to-politicians.html">How to Talk to Politicians</a></li>
-<li><a href="/australia-ai-strategy.html">Australia’s AI Strategy Can Work</a></li>
-<li><a href="/british-adventuring-and-eccentrics.html">On British Adventuring and Eccentrics</a></li>
-</ul></section>
-<section id="subscribe" class="sh-signup" aria-labelledby="signup-heading">
-  <h2 id="signup-heading">Notes by email</h2>
-  <form action="https://buttondown.com/api/emails/embed-subscribe/TaiPanSam" method="post">
-    <input type="hidden" name="embed" value="1">
-    <label for="notes-email">Email address</label>
-    <div class="sh-signup-fields">
-      <input id="notes-email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
-      <button type="submit">Subscribe</button>
-    </div>
-  </form>
+<dl class="memo-meta">
+ <dt>From:</dt><dd><b>Sam Hogg</b> <svg class="initials" aria-hidden="true" viewBox="0 0 110 64" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="2.2" d="M42 15C57 0 25 14 16 26 9 36 51 23 45 33 43 38 33 43 20 47S3 46 10 41M36 50C49 40 69 7 64 5 60 3 42 45 44 49S68 32 82 9C76 11 61 45 62 52 65 56 73 42 84 38"/>
+<path stroke-width="1.1" d="M11 52Q65 35 101 33M46 39C71 28 82 27 88 28M44 47C51 38 64 10 64 6M73 16Q60 45 62 52M18 28Q36 27 43 31"/>
+</svg></dd>
+ <dt>Subject:</dt><dd>China, emerging technologies and foreign policy</dd>
+</dl>
+<p class="intro">I write for and advise politicians, diplomats and business leaders. I’m based in Sydney and taking on freelance <a href="mailto:sam@beijingtobritain.com?subject=Project%20enquiry">research, writing and consulting</a> work.</p>
+<section class="register">
+<div class="index-title"><h2>Writing</h2><a href="/marginal-takes.html">Full archive</a></div>
+{% assign archive = site.pages | where: "url", "/marginal-takes.html" | first %}
+{% assign entries = archive.notes | concat: archive.web_only | sort: 'published' | reverse | concat: page.earlier %}
+<ol>
+  {% for note in entries limit:8 %}
+  {% assign published = note.published %}
+  {% if note.month %}{% assign published = note.month | append: "-01" %}{% endif %}
+  <li><a href="{{ note.path | escape }}"><span class="idx-name">{{ note.title | escape }}</span><span class="dots" aria-hidden="true"></span><time datetime="{{ published | date: '%Y-%m' }}">{{ published | date: "%b %Y" }}</time></a></li>
+  {% endfor %}
+</ol>
 </section>
-</div>
-<section><h2>The archive</h2><ul>
-<li><a href="/marginal-takes.html">Marginal Takes</a><p class="sh-note">All my essays and shorter notes, including the odd story picked up in a bar.</p></li>
-<li><a href="/in-circulation.html">In Circulation</a><p class="sh-note">Where my work was picked up and acted on. In parliamentary reports, in the media, and in other documents and outputs.</p></li>
-<li><a href="https://beijingtobritain.substack.com/" target="_blank" rel="noopener">Beijing to Britain</a><p class="sh-note">The newsletter I founded to cover Britain’s relationship with China. Over a million reads across 140 countries.</p></li>
-<li><a href="/artificial-friction.html">Artificial Friction</a><p class="sh-note">Theodore Roosevelt, the Australian producer Flume, and the case for making life a little harder on purpose.</p></li>
-</ul></section>
-</div>
-<footer><div><p><i>An open question.</i> Did RuneScape’s Grand Exchange teach a generation how markets work?</p>
-<p class="sh-contact"><a href="mailto:sam@beijingtobritain.com">sam@beijingtobritain.com</a></p></div><img src="/frog.jpg" width="110" height="50" alt="A frog above the words ‘Analysis is my passion’."></footer>
-</main>
+<section class="elsewhere"><h2>Elsewhere</h2><div><a href="/marginal-takes.html">Marginal Takes</a> <a href="https://beijingtobritain.substack.com/" target="_blank" rel="noopener">Beijing to Britain</a> <a href="/artificial-friction.html">Artificial Friction</a></div></section>
+<form class="signup" id="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/TaiPanSam" method="post">
+   <input type="hidden" name="embed" value="1">
+   <label for="notes-email">Notes by email</label>
+   <div class="entry"><input id="notes-email" name="email" type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" autocapitalize="none" spellcheck="false" required>
+   <button type="submit">Subscribe</button></div>
+</form>
+<footer><a href="mailto:sam@beijingtobritain.com">sam@beijingtobritain.com</a> <span>Sydney, Australia</span></footer>
+</article></div></div></main>
 </body>
 </html>
